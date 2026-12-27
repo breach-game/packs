@@ -2,7 +2,7 @@
 
 Missions written by players for [BREACH](https://github.com/breach-game/breach), the cybersecurity thriller that runs in your browser. Every pack here is reviewed, checked by CI, then published to a signed catalogue that the game reads under **Community missions** on its title screen.
 
-**Play:** https://breach-game.github.io/breach/ (title screen, then *Community missions*)
+**Play:** https://breach.insertnocoin.eu/ (title screen, then *Community missions*)
 **Write your own:** read [CONTRIBUTING.md](CONTRIBUTING.md), the complete guide, then [docs/workflow.md](docs/workflow.md) for how to push it and what happens next.
 
 ## What a pack is
